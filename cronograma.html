@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cronograma de Clases</title>
+<style>
+body { 
+    margin: 0; 
+    padding: 20px; 
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    min-height: 100vh;
+}
+.container { 
+    max-width: 800px; 
+    margin: 0 auto; 
+    background: white; 
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+}
+.header { 
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white; 
+    padding: 40px 30px; 
+    text-align: center;
+}
+.header h1 { margin: 0 0 10px 0; font-size: 42px; }
+.header p { margin: 0; font-size: 20px; opacity: 0.95; }
+.info { 
+    background: #f8f9fa; 
+    padding: 25px; 
+    display: grid; 
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    text-align: center;
+    border-bottom: 3px solid #667eea;
+}
+.info div { font-size: 15px; }
+.info strong { display: block; color: #667eea; margin-bottom: 5px; font-size: 16px; }
+.content { padding: 30px; }
+.semana { 
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white; 
+    padding: 15px 20px; 
+    border-radius: 10px; 
+    margin: 25px 0 15px 0;
+    font-weight: bold;
+    font-size: 22px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.tema-semana {
+    font-size: 16px;
+    font-weight: normal;
+    opacity: 0.95;
+    font-style: italic;
+}
+.clase { 
+    background: #f8f9fa; 
+    border-left: 5px solid #667eea; 
+    padding: 18px; 
+    margin-bottom: 15px;
+    border-radius: 8px;
+    transition: transform 0.2s;
+}
+.clase:hover {
+    transform: translateX(5px);
+}
+.clase-num { 
+    display: inline-block;
+    background: #667eea; 
+    color: white; 
+    width: 40px; 
+    height: 40px; 
+    border-radius: 50%; 
+    text-align: center; 
+    line-height: 40px;
+    font-weight: bold;
+    margin-right: 12px;
+    font-size: 16px;
+}
+.fecha { font-weight: bold; color: #333; margin-bottom: 10px; font-size: 17px; }
+.tema { color: #555; font-size: 15px; padding-left: 52px; line-height: 1.8; }
+.footer { 
+    background: #f8f9fa; 
+    padding: 25px; 
+    text-align: center; 
+    color: #666;
+    border-top: 3px solid #667eea;
+    font-size: 16px;
+}
+@media (max-width: 700px) {
+    .info { grid-template-columns: repeat(2, 1fr); }
+    .header h1 { font-size: 28px; }
+}
+</style>
+</head>
+<body>
+<div class="container">
+    <div class="header">
+        <h1>📖 Cronograma de Clases</h1>
+        <p>Pedagogía y Didáctica - Enero 2025</p>
+    </div>
+    
+    <div class="info">
+        <div><strong>📅 Inicio</strong>Lunes 6 de enero</div>
+        <div><strong>🎯 Finalización</strong>Viernes 31 de enero</div>
+        <div><strong>📆 Días de clase</strong>Lun - Mié - Vie</div>
+        <div><strong>📊 Total</strong>12 clases</div>
+    </div>
+    
+    <div class="content">
+        <div class="semana">
+            <span>Semana 1</span>
+            <span class="tema-semana">Historia de la educación</span>
+        </div>
+        
+        <div class="clase">
+            <div class="fecha"><span class="clase-num">1</span>Lunes 6 de enero</div>
+            <div class="tema">📚 Historia de la educación y la pedagogía</div>
+        </div>
+        
+        <div class="clase">
+            <div class="fecha"><span class="clase-num">2</span>Miércoles 8 de enero</div>
+            <div class="tema">📚 Ideas y pensamientos educativos en Latinoamérica</div>
+        </div>
+        
+        <div class="clase">
+            <div class="fecha"><span class="clase-num">3</span>Viernes 10 de enero</div>
+            <div class="tema">📚 Carta 1 de Cartas a quien pretende enseñar - Freire Paulo</div>
+        </div>
+        
+        <div class="semana">
+            <span>Semana 2</span>
+            <span class="tema-semana">Didáctica</span>
+        </div>
+        
+        <div class="clase">
+            <div class="fecha"><span class="clase-num">4</span>Lunes 13 de enero</div>
+            <div class="tema">📚 Qué es la didáctica y por qué es importante para un maestro</div>
+        </div>
+        
+        <div class="clase">
+            <div class="fecha"><span class="clase-num">5</span>Miércoles 15 de enero</div>
+            <div class="tema">📚 Enseñanza para la Diversidad Cap.1 - ANIJOVICH-MALBERGIER-SIGAL</div>
+        </div>
+        
+        <div class="clase">
+            <div class="fecha"><span class="clase-num">6</span>Viernes 17 de enero</div>
+            <div class="tema">📚 Diálogo Interdisciplinar Psicopedagogía Didáctica Pedagogía<br>📚 Elementos de una planificación</div>
+        </div>
+        
+        <div class="semana">
+            <span>Semana 3</span>
+            <span class="tema-semana">Psicología</span>
+        </div>
+        
+        <div class="clase">
+            <div class="fecha"><span class="clase-num">7</span>Lunes 20 de enero</div>
+            <div class="tema">📚 Teorías psicológicas del aprendizaje</div>
+        </div>
+        
+        <div class="clase">
+            <div class="fecha"><span class="clase-num">8</span>Miércoles 22 de enero</div>
+            <div class="tema">📚 Piaget: El desarrollo mental del niño<br>📚 Vygotsky: Teoría sociocultural</div>
+        </div>
+        
+        <div class="clase">
+            <div class="fecha"><span class="clase-num">9</span>Viernes 24 de enero</div>
+            <div class="tema">📚 La psicología social de la educación<br>📚 Facilitadores de la Convivencia - Material Esc de Psicología Social</div>
+        </div>
+        
+        <div class="semana">
+            <span>Semana 4</span>
+            <span class="tema-semana">Evaluación y Calificación</span>
+        </div>
+        
+        <div class="clase">
+            <div class="fecha"><span class="clase-num">10</span>Lunes 27 de enero</div>
+            <div class="tema">📚 Díaz - Barriga: Tipos de evaluación</div>
+        </div>
+        
+        <div class="clase">
+            <div class="fecha"><span class="clase-num">11</span>Miércoles 29 de enero</div>
+            <div class="tema">📚 Calificar o evaluar<br>📚 Evaluación docente y mejora profesional</div>
+        </div>
+        
+        <div class="clase">
+            <div class="fecha"><span class="clase-num">12</span>Viernes 31 de enero</div>
+            <div class="tema">📚 Los desafíos de la educación del futuro</div>
+        </div>
+    </div>
+    
+    <div class="footer">
+        ✨ ¡Nos vemos en clase! ✨<br><br>
+        Recordá traer los materiales correspondientes a cada sesión
+    </div>
+</div>
+</body>
+</html>
